@@ -1,0 +1,20 @@
+{
+    'name': 'Restaurant POS System',
+    'version': '19.0.1.0.0',
+    'category': 'Point of Sale',
+    'summary': 'Simple restaurant table, menu and order management system',
+    'author': 'Tanvir Ahmed',
+    'depends': ['base'],
+    'data': [
+        'security/ir.model.access.csv',
+        'data/restaurant_sequence.xml',
+        'views/restaurant_table_views.xml',
+        'views/restaurant_menu_category_views.xml',
+        'views/restaurant_menu_item_views.xml',
+        'views/restaurant_order_views.xml',
+        'views/restaurant_menu.xml',
+    ],
+    'installable': True,
+    'application': True,
+    'license': 'LGPL-3',
+}

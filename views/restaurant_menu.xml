@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <menuitem id="menu_restaurant_pos_root"
+              name="Restaurant POS"
+              sequence="10"/>
+
+    <menuitem id="menu_restaurant_order"
+              name="Orders"
+              parent="menu_restaurant_pos_root"
+              action="action_restaurant_order"
+              sequence="1"/>
+
+    <menuitem id="menu_restaurant_table"
+              name="Tables"
+              parent="menu_restaurant_pos_root"
+              action="action_restaurant_table"
+              sequence="2"/>
+
+    <menuitem id="menu_restaurant_menu_item"
+              name="Menu Items"
+              parent="menu_restaurant_pos_root"
+              action="action_restaurant_menu_item"
+              sequence="3"/>
+
+    <menuitem id="menu_restaurant_menu_category"
+              name="Menu Categories"
+              parent="menu_restaurant_pos_root"
+              action="action_restaurant_menu_category"
+              sequence="4"/>
+
+</odoo>
